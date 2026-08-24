@@ -1,0 +1,34 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/ax8CPin2LTHD9NVrKUWh76.git",
+    "expiration": "2026-08-25T13:12:04.902Z",
+    "token": "art_v2_x_523c57f4ba899a7298aa2744caaab8dbd3f5e5d7?expires=1787663524",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "smk-maarif1-wates",
+  "path": "/home/ubuntu/smk-maarif1-wates",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "YuvoKK7FZQKEqWKfeTaQQ3",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "mcNpx6WCjJQ6K2e4WmQMNv",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "raffa satria",
+    "OWNER_OPEN_ID": "6sBj2bcJsHYdZGqXj46L6V",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "3f90e76a-87d4-4773-9ea9-d77314e391ee",
+    "VITE_APP_ID": "ax8CPin2LTHD9NVrKUWh76",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "SMK MA'ARIF 1 WATES",
+    "VITE_FRONTEND_FORGE_API_KEY": "TzjjPLRa4DQAmpEEBVVaLs",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
